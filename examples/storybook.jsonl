@@ -1,0 +1,5 @@
+{"id":"storybook-01","thread":"storybook-demo","actor":"coordinator","kind":"request","text":"Draft a one-paragraph opening for a fictional storybook."}
+{"id":"storybook-02","thread":"storybook-demo","actor":"writer","kind":"claim","text":"I will draft the opening in this thread."}
+{"id":"storybook-03","thread":"storybook-demo","actor":"reviewer","kind":"note","text":"Keep the setting and character names fictional."}
+{"id":"storybook-04","thread":"storybook-demo","actor":"writer","kind":"done","text":"The first paragraph is ready for the reviewer."}
+{"id":"storybook-05","thread":"storybook-demo","actor":"reviewer","kind":"verified","text":"The opening is one paragraph and uses fictional names."}
